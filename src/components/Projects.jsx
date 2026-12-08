@@ -16,11 +16,19 @@ const Projects = () => {
 
       {/* Projects Grid */}
       <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
-        {projectList.map(({ name, image, live, github, tech, challenge }) => (
+        {projectList.map(({ name, image, live, github, tech, challenge }, index) => (
           <div
-            key={name}
-            className="bg-gray-800 border border-gray-700 rounded-lg p-4 overflow-hidden"
-          >
+             key={name}
+             className="group relative bg-gray-800 border border-gray-700 rounded-xl p-4 overflow-hidden
+             transition-all duration-300 hover:-translate-y-2 hover:border-blue-500
+             hover:shadow-xl hover:shadow-blue-500/10"
+        >
+  {/* Featured Badge */}
+  {index === 0 && (
+    <span className="absolute top-6 left-6 z-10 bg-blue-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+      ⭐ Featured Project
+    </span>
+  )}
             {/* Project Image */}
             <div className="relative overflow-hidden rounded-md mb-4">
               <img
