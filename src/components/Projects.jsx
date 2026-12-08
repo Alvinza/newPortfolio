@@ -42,9 +42,22 @@ const Projects = () => {
             <h3 className="text-xl font-semibold text-white">{name}</h3>
 
             {/* Tech */}
-            <p className="text-gray-300 mt-2">
-              <span className="text-blue-400 font-medium">Tech:</span> {tech}
-            </p>
+           <div className="mt-4">
+  <p className="text-sm text-gray-400 mb-2 font-medium">
+    Technologies Used
+  </p>
+
+  <div className="flex flex-wrap gap-2">
+    {tech.split(",").map((technology) => (
+      <span
+        key={technology.trim()}
+        className="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2 py-1 rounded-md"
+      >
+        {technology.trim()}
+      </span>
+    ))}
+  </div>
+</div>
 
             {/* Project Links */}
             <div className="flex gap-4 mt-3">
