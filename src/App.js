@@ -39,6 +39,7 @@ const App = () => {
       <About />
       <Projects />
       <Achievements />
+      <MyJourney />
       <Contact />
       <Footer />
       <ToastContainer />
